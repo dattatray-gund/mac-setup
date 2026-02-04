@@ -1,0 +1,6 @@
+# SDKMAN candidates file
+# Format: candidate version
+sbt
+scala
+java 21.0.9-tem
+# java 25.0.1-tem
